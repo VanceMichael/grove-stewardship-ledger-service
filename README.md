@@ -13,6 +13,11 @@
 - `stewardship` 包含 `id`, `tree`, `household`, `steward`, `day`, `event`, `cents`。
 - `month_closures` 包含 `id`, `period`, `area`, `atDay`, `payoutRef`。
 
+- `area_notices` 包含 `id`, `area`, `kind`, `day`, `signedBy`, `work`。
+- `ticket_replacements` 包含 `id`, `ticket`, `originalType`, `acceptedType`, `day`, `difference`。
+
+area_notices 是开闭确认和前置验收记录，票务端 ticket_replacements 是顾客完成确认的改票事实。票务规则的日期区间为左闭右开。票价分配按票据列明的比例，以整数分记账。可分部分取整后余额归同票的最大份额承担方，份额相同按区域号排序。
+
 ## 使用资料
 
 使用 Node.js 22.23.4。读取资料及检查关联只用 Node.js 自带模块。

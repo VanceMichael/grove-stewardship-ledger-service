@@ -179,5 +179,57 @@
       "atDay": 33,
       "payoutRef": "CASH-2"
     }
+  ],
+  "area_notices": [
+    {
+      "id": "N1",
+      "area": "A",
+      "kind": "temporaryClosure",
+      "day": 20,
+      "signedBy": "经理甲",
+      "work": null
+    },
+    {
+      "id": "N2",
+      "area": "A",
+      "kind": "needsInspection",
+      "day": 23,
+      "signedBy": "经理甲",
+      "work": "W3"
+    },
+    {
+      "id": "N3",
+      "area": "A",
+      "kind": "inspectAccepted",
+      "day": 27,
+      "signedBy": "验收人乙",
+      "work": "W3"
+    },
+    {
+      "id": "N4",
+      "area": "A",
+      "kind": "openForSale",
+      "day": 29,
+      "signedBy": "经理甲",
+      "work": "W3"
+    }
+  ],
+  "ticket_replacements": [
+    {
+      "id": "E1",
+      "ticket": "R2",
+      "originalType": "full",
+      "acceptedType": "accessible",
+      "day": 21,
+      "difference": 700
+    },
+    {
+      "id": "E2",
+      "ticket": "R3",
+      "originalType": "accessible",
+      "acceptedType": "accessible",
+      "day": 22,
+      "difference": 0
+    }
   ]
 }

@@ -45,5 +45,21 @@
     "area": "text",
     "atDay": "int",
     "payoutRef": "text"
+  },
+  "area_notices": {
+    "id": "text",
+    "area": "text",
+    "kind": "text",
+    "day": "int",
+    "signedBy": "text",
+    "work": "@stewardship"
+  },
+  "ticket_replacements": {
+    "id": "text",
+    "ticket": "@tickets",
+    "originalType": "text",
+    "acceptedType": "text",
+    "day": "int",
+    "difference": "int"
   }
 }
