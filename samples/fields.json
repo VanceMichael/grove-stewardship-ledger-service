@@ -1,0 +1,49 @@
+{
+  "trees": {
+    "id": "text",
+    "area": "text",
+    "name": "text"
+  },
+  "household_shares": {
+    "id": "text",
+    "tree": "@trees",
+    "household": "text",
+    "shareBps": "int",
+    "from": "int",
+    "to": "int",
+    "confirmed": "int"
+  },
+  "allocations": {
+    "id": "text",
+    "area": "text",
+    "ticketType": "text",
+    "revenueBps": "int",
+    "from": "int",
+    "to": "int"
+  },
+  "tickets": {
+    "id": "text",
+    "kind": "text",
+    "original": "text",
+    "day": "int",
+    "postedDay": "int",
+    "type": "text",
+    "cents": "int"
+  },
+  "stewardship": {
+    "id": "text",
+    "tree": "@trees",
+    "household": "text",
+    "steward": "text",
+    "day": "int",
+    "event": "text",
+    "cents": "int"
+  },
+  "month_closures": {
+    "id": "text",
+    "period": "text",
+    "area": "text",
+    "atDay": "int",
+    "payoutRef": "text"
+  }
+}

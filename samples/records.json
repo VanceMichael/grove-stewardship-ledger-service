@@ -1,0 +1,183 @@
+{
+  "trees": [
+    {
+      "id": "T1",
+      "area": "A",
+      "name": "东坡古树"
+    },
+    {
+      "id": "T2",
+      "area": "A",
+      "name": "井边古树"
+    },
+    {
+      "id": "T3",
+      "area": "B",
+      "name": "登坡古树"
+    }
+  ],
+  "household_shares": [
+    {
+      "id": "H1",
+      "tree": "T1",
+      "household": "户甲",
+      "shareBps": 10000,
+      "from": 1,
+      "to": 18,
+      "confirmed": 2
+    },
+    {
+      "id": "H2",
+      "tree": "T1",
+      "household": "户乙",
+      "shareBps": 10000,
+      "from": 18,
+      "to": 32,
+      "confirmed": 35
+    },
+    {
+      "id": "H3",
+      "tree": "T2",
+      "household": "户丙",
+      "shareBps": 10000,
+      "from": 1,
+      "to": 32,
+      "confirmed": 2
+    },
+    {
+      "id": "H4",
+      "tree": "T3",
+      "household": "户乙",
+      "shareBps": 10000,
+      "from": 1,
+      "to": 32,
+      "confirmed": 2
+    }
+  ],
+  "allocations": [
+    {
+      "id": "A1",
+      "area": "A",
+      "ticketType": "full",
+      "revenueBps": 6500,
+      "from": 1,
+      "to": 20
+    },
+    {
+      "id": "A2",
+      "area": "B",
+      "ticketType": "full",
+      "revenueBps": 3500,
+      "from": 1,
+      "to": 20
+    },
+    {
+      "id": "A3",
+      "area": "B",
+      "ticketType": "full",
+      "revenueBps": 10000,
+      "from": 20,
+      "to": 32
+    },
+    {
+      "id": "A4",
+      "area": "B",
+      "ticketType": "accessible",
+      "revenueBps": 10000,
+      "from": 12,
+      "to": 32
+    }
+  ],
+  "tickets": [
+    {
+      "id": "R1",
+      "kind": "sale",
+      "original": null,
+      "day": 17,
+      "postedDay": 17,
+      "type": "full",
+      "cents": 2500
+    },
+    {
+      "id": "R2",
+      "kind": "sale",
+      "original": null,
+      "day": 21,
+      "postedDay": 23,
+      "type": "full",
+      "cents": 3000
+    },
+    {
+      "id": "R3",
+      "kind": "sale",
+      "original": null,
+      "day": 22,
+      "postedDay": 24,
+      "type": "accessible",
+      "cents": 2000
+    },
+    {
+      "id": "R4",
+      "kind": "refund",
+      "original": "R1",
+      "day": 30,
+      "postedDay": 36,
+      "type": "full",
+      "cents": 900
+    }
+  ],
+  "stewardship": [
+    {
+      "id": "W1",
+      "tree": "T1",
+      "household": "户甲",
+      "steward": "队甲",
+      "day": 16,
+      "event": "assigned",
+      "cents": 7000
+    },
+    {
+      "id": "W2",
+      "tree": "T1",
+      "household": "户甲",
+      "steward": "队乙",
+      "day": 17,
+      "event": "temporarilyAccepted",
+      "cents": 7000
+    },
+    {
+      "id": "W3",
+      "tree": "T1",
+      "household": "户甲",
+      "steward": "队乙",
+      "day": 19,
+      "event": "completed",
+      "cents": 7000
+    },
+    {
+      "id": "W4",
+      "tree": "T3",
+      "household": "户乙",
+      "steward": "队乙",
+      "day": 22,
+      "event": "evidenceRejected",
+      "cents": 5900
+    }
+  ],
+  "month_closures": [
+    {
+      "id": "M1",
+      "period": "2026-11",
+      "area": "A",
+      "atDay": 33,
+      "payoutRef": "CASH-1"
+    },
+    {
+      "id": "M2",
+      "period": "2026-11",
+      "area": "B",
+      "atDay": 33,
+      "payoutRef": "CASH-2"
+    }
+  ]
+}
