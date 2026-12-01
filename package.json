@@ -8,6 +8,7 @@
   },
   "scripts": {
     "sample": "node tools/read-sample.js",
+    "ledger": "node tools/ledger.js",
     "test": "node --test"
   }
 }
